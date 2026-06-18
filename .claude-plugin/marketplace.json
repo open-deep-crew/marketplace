@@ -108,6 +108,18 @@
           "disabled": false
         }
       }
+    },
+    {
+      "name": "xquik-x-data",
+      "description": "Use Xquik for current X/Twitter data collection in OpenDeepCrew workflows",
+      "category": "data",
+      "commands": [],
+      "skills": [
+        "./atoms/skills/xquik-x-data"
+      ],
+      "hooks": [],
+      "agents": [],
+      "mcpServers": {}
     }
   ]
 }
