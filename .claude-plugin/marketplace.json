@@ -108,6 +108,18 @@
           "disabled": false
         }
       }
+    },
+    {
+      "name": "hol-guard",
+      "description": "HOL Guard local runtime safety for supported AI coding harnesses",
+      "category": "security",
+      "commands": [],
+      "skills": [
+        "./atoms/skills/hol-guard"
+      ],
+      "hooks": [],
+      "agents": [],
+      "mcpServers": {}
     }
   ]
 }
