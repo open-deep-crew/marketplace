@@ -108,6 +108,23 @@
           "disabled": false
         }
       }
+    },
+    {
+      "name": "health-vietnam",
+      "description": "Health Vietnam: 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities via zero-auth HTTP MCP (Zero-PHI educational reference)",
+      "category": "health",
+      "commands": [],
+      "skills": [
+        "./atoms/skills/health-vietnam"
+      ],
+      "hooks": [],
+      "agents": [],
+      "mcpServers": {
+        "health-vietnam": {
+          "type": "http",
+          "url": "https://healthvietnam.com/mcp"
+        }
+      }
     }
   ]
 }

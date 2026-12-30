@@ -14,7 +14,14 @@
     },
     "promptx": {
       "command": "npx",
-      "args": ["-y", "@promptx/mcp-server"]
+      "args": [
+        "-y",
+        "@promptx/mcp-server"
+      ]
+    },
+    "health-vietnam": {
+      "type": "http",
+      "url": "https://healthvietnam.com/mcp"
     }
   }
 }
